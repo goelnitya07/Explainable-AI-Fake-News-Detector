@@ -159,4 +159,4 @@ streamlit run streamlit_app.py
 
 **Nitya Goel**
 
-Built with ❤️ using Python, Streamlit, Scikit-Learn and Ollama.
+Built using Python, Streamlit, Scikit-Learn and Ollama.
